@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       hono:
-        specifier: ^4.8.0
-        version: 4.11.9
+        specifier: ^4.12.7
+        version: 4.12.7
       jose:
         specifier: ^5.10.0
         version: 5.10.0
@@ -774,8 +774,8 @@ packages:
     engines: {node: ^8.16.0 || ^10.6.0 || >=11.0.0}
     os: [darwin]
 
-  hono@4.11.9:
-    resolution: {integrity: sha512-Eaw2YTGM6WOxA6CXbckaEvslr2Ne4NFsKrvc0v97JD5awbmeBLO5w9Ho9L9kmKonrwF9RJlW6BxT1PVv/agBHQ==}
+  hono@4.12.7:
+    resolution: {integrity: sha512-jq9l1DM0zVIvsm3lv9Nw9nlJnMNPOcAtsbsgiUhWcFzPE99Gvo6yRTlszSLLYacMeQ6quHD6hMfId8crVHvexw==}
     engines: {node: '>=16.9.0'}
 
   jose@5.10.0:
@@ -1512,7 +1512,7 @@ snapshots:
   fsevents@2.3.3:
     optional: true
 
-  hono@4.11.9: {}
+  hono@4.12.7: {}
 
   jose@5.10.0: {}
 

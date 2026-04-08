@@ -16,7 +16,7 @@
     "test:security": "vitest run tests/security"
   },
   "dependencies": {
-    "hono": "^4.8.0",
+    "hono": "^4.12.12",
     "jose": "^5.10.0",
     "zod": "^3.24.1"
   },
